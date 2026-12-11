@@ -12,16 +12,23 @@
 
 ---
 
-## 🌸 About Me
+
+## <img src="https://api.iconify.design/lucide/flower-2.svg?color=%23B87D91" width="25"/> About Me
 
 I'm an Information Technology student at Southern Connecticut State University with a passion for cybersecurity, IT infrastructure, and software development.
 
-- 🎓 Information Technology & Cybersecurity
-- 💻 AV/IT Technician Student Worker
-- 🔐 Interested in cybersecurity and IT operations
-- 🤝 Computer Science Club Secretary
-- 🌱 Continuously learning and building practical solutions
-- 💼 Open to Full Time & Summer 2027 opportunities
+<img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%23B87D91" width="20"/> &nbsp; Information Technology & Cybersecurity
+
+<img src="https://api.iconify.design/lucide/monitor.svg?color=%23B87D91" width="20"/> &nbsp; AV/IT Technician Student Worker
+
+<img src="https://api.iconify.design/lucide/shield-check.svg?color=%23B87D91" width="20"/> &nbsp; Interested in cybersecurity and IT operations
+
+<img src="https://api.iconify.design/lucide/users.svg?color=%23B87D91" width="20"/> &nbsp; Computer Science Club Secretary
+
+<img src="https://api.iconify.design/lucide/sprout.svg?color=%23B87D91" width="20"/> &nbsp; Continuously learning and building practical solutions
+
+<img src="https://api.iconify.design/lucide/briefcase-business.svg?color=%23B87D91" width="20"/> &nbsp; Open to Summer 2027 opportunities
+
 
 ---
 
